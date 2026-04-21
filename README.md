@@ -2,11 +2,10 @@
 
 ## 🚀 Live Demo
 
-👉 https://your-vercel-link.vercel.app
-
+👉 accredian-enterprise-five.vercel.app
 ## 📂 GitHub Repository
 
-👉 https://github.com/your-username/accredian-enterprise
+👉 https://github.com/Yaswanth-rajana/accredian-enterprise
 
 ---
 
@@ -141,7 +140,7 @@ AI was used as a **productivity tool**, while all final decisions and refinement
 ### 1. Clone the repository
 
 ```
-git clone https://github.com/your-username/accredian-enterprise
+git clone https://github.com/Yaswanth-rajana/accredian-enterprise
 cd accredian-enterprise
 ```
 
