@@ -2,7 +2,7 @@
 
 ## 🚀 Live Demo
 
-👉 accredian-enterprise-five.vercel.app
+👉 https://accredian-enterprise-five.vercel.app
 ## 📂 GitHub Repository
 
 👉 https://github.com/Yaswanth-rajana/accredian-enterprise
