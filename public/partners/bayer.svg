@@ -1,0 +1,11 @@
+<svg width="180" height="60" viewBox="0 0 180 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <circle cx="90" cy="30" r="24" stroke="#8BC34A" stroke-width="3"/>
+  <circle cx="90" cy="30" r="24" stroke="#52A6F7" stroke-width="3" stroke-dasharray="75 75" stroke-dashoffset="37"/>
+  <line x1="90" y1="8" x2="90" y2="52" stroke="#34495E" stroke-width="2"/>
+  <text x="83" y="21" fill="#34495E" font-family="Arial, sans-serif" font-size="8" font-weight="700">B</text>
+  <text x="83" y="29" fill="#34495E" font-family="Arial, sans-serif" font-size="8" font-weight="700">A</text>
+  <text x="83" y="37" fill="#34495E" font-family="Arial, sans-serif" font-size="8" font-weight="700">Y</text>
+  <text x="83" y="45" fill="#34495E" font-family="Arial, sans-serif" font-size="8" font-weight="700">E</text>
+  <text x="83" y="53" fill="#34495E" font-family="Arial, sans-serif" font-size="8" font-weight="700">R</text>
+  <text x="70" y="33" fill="#34495E" font-family="Arial, sans-serif" font-size="8" font-weight="700">BAYER</text>
+</svg>

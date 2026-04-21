@@ -1,0 +1,11 @@
+<svg width="180" height="60" viewBox="0 0 180 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <text x="42" y="37" fill="#2F6FD6" font-family="Arial, sans-serif" font-size="28" font-weight="700" letter-spacing="2">IBM</text>
+  <g stroke="#2F6FD6" stroke-width="2">
+    <line x1="40" y1="14" x2="116" y2="14"/>
+    <line x1="40" y1="20" x2="116" y2="20"/>
+    <line x1="40" y1="26" x2="116" y2="26"/>
+    <line x1="40" y1="32" x2="116" y2="32"/>
+    <line x1="40" y1="38" x2="116" y2="38"/>
+    <line x1="40" y1="44" x2="116" y2="44"/>
+  </g>
+</svg>
